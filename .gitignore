@@ -1,0 +1,74 @@
+#---------------------------------------------------
+# OSOBISTE PLIKI KONFIGURACYJNE I DANE LOKALNE
+#---------------------------------------------------
+
+# Ścieżki SDK (specyficzne dla maszyny)
+local.properties
+
+# Metadane projektu Android Studio / IntelliJ (specyficzne dla IDE i maszyny)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/assetWizardSettings.xml
+.idea/codeStyles/
+.idea/jarRepositories.xml
+.idea/libraries/
+
+# Usunięcie katalogu .idea w całości jest też częste
+# i wymusza jego czyste ponowne utworzenie przez IDE, 
+# ale zachowanie vcs.xml jest opcjonalne.
+.idea/
+
+#---------------------------------------------------
+# GENEROWANE DANE I ARTEFAKTY KOMPILACJI
+#---------------------------------------------------
+
+# Katalogi wyjściowe kompilacji dla projektu i modułów
+*/build/
+.gradle/
+**/build/
+
+# Ręcznie generowane pliki w głównym katalogu
+# (zwykle używane przez niektóre wtyczki Gradle)
+.out/
+
+#---------------------------------------------------
+# KONTROLA WERSJI W INNYCH ŚRODOWISKACH
+#---------------------------------------------------
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+#---------------------------------------------------
+# INNE GENEROWANE PLIKI
+#---------------------------------------------------
+
+# Pliki pamięci podręcznej systemu
+*.iml
+
+# Logi
+*.log
+
+# Dane związane z debugowaniem natywnym
+*.pdb
+
+# Crashlytics/Fabric
+crashlytics.properties
+
+# Aplikacje do podglądu (np. dla Fluttera)
+app/.externalNativeBuild
+app/.cxx
+
+# Pliki APK, AAB i inne gotowe paczki
+*.apk
+*.aab
+*.aar
+*.ap_
+*.swp
+
+# Wirtualne urządzenia (AVD) i emulatory
+*.ini
+*.iso
